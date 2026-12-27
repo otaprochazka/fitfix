@@ -16,7 +16,7 @@ export interface PrivacyZone {
   radiusM: number
 }
 
-const STORAGE_KEY = 'fitfix.privacy.zones.v1'
+const STORAGE_KEY = 'fitfix.privacy.zones.v1' // gitleaks:allow — localStorage key name, not a credential
 export const DEFAULT_RADIUS_M = 200
 
 export function loadZones(): PrivacyZone[] {
